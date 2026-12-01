@@ -1,4 +1,4 @@
-# Hi 🦙, I'm Jose. I'm a Peruvian software engineer based in Japan.
+# Hi 🦙, I'm Jose. I'm a Software Engineer based in Japan.
 
 - 🔭 I'm currently working at **SODA Inc**
 
