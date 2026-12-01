@@ -2,8 +2,7 @@
 
 - 🔭 I'm currently working at **SODA Inc**
 
-- 🌱 I'm currently learning **Concurrency in Go.
-LLMs**
+- 🌱 I'm currently studying for the **Fundamentals of Engineering** national exam.
 
 - 👯 I'm looking to collaborate on **Golang projects.**
 
