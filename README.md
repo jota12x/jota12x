@@ -1,6 +1,6 @@
 # Hi 🦙, I'm Jose. I'm a Peruvian software engineer based in Japan.
 
-- 🔭 I'm currently working on **Soda**
+- 🔭 I'm currently working at **Soda INC**
 
 - 🌱 I'm currently learning **Concurrency in Go.
 LLMs**
